@@ -1,0 +1,5 @@
+{
+  "name": "AI-Driven Schema Aware Query Assistant",
+  "description": "A prototype for AI-assisted SQL query generation and database schema analysis, designed for low-code environments.",
+  "requestFramePermissions": []
+}
